@@ -23,6 +23,7 @@ I'm Dakota (legal name Tanner). I've completed a 6 month SOC analyst internships
   <a href="https://www.credly.com/badges/fee74d29-2be5-4e92-9274-a83b6ed6ad75/public_url"><img alt="CompTIA CySA+" height="28" src="https://img.shields.io/badge/CompTIA-CySA%2B-C8202F?style=flat-square"></a>
   <a href="https://www.credly.com/badges/a16c5c4f-520a-4b38-8507-d6ea522cb425/public_url"><img alt="CompTIA Security+" height="28" src="https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat-square"></a>
   <a href="https://www.credly.com/badges/08cc7d5e-2527-4f83-b2ae-4bb29471d6cc/public_url"><img alt="CompTIA Network+" height="28" src="https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=flat-square"></a>
+  <a href="https://www.credly.com/badges/85eda06b-59f4-43cb-b115-1f7df6b39bdf/public_url"><img alt="TryHackMe AI1" height="28" src="https://img.shields.io/badge/TryHackMe-AI1-212C42?style=flat-square&logo=tryhackme&logoColor=white"></a>
   <a href="https://www.credly.com/badges/14c70810-ae17-41f1-b6ee-36fc762ab531/public_url"><img alt="TryHackMe SAL2" height="28" src="https://img.shields.io/badge/TryHackMe-SAL2-212C42?style=flat-square&logo=tryhackme&logoColor=white"></a>
   <a href="https://www.credly.com/badges/abe26ddb-fdce-4d0e-81cb-304966ec1087/public_url"><img alt="TryHackMe SAL1" height="28" src="https://img.shields.io/badge/TryHackMe-SAL1-212C42?style=flat-square&logo=tryhackme&logoColor=white"></a>
 </p>
