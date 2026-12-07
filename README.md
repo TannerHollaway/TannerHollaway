@@ -67,7 +67,7 @@ Five Sigma rules that CI validates and converts to SPL, KQL, and ES|QL whenever 
 
 **[BTLO investigations](https://github.com/TannerHollaway/BTLO-Challenges)**
 
-Write-ups from Blue Team Labs Online: a Dridex infection from a PCAP, an obfuscated PowerShell downloader, a shellcode injection sample, and Sysmon and auditd log analysis.
+Write-ups from Blue Team Labs Online: a Dridex infection from a PCAP, an obfuscated PowerShell downloader, a shellcode injection sample, and Sysmon log analysis.
 
 `Wireshark` `Ghidra` `CyberChef` `Volatility`
 
@@ -123,6 +123,4 @@ Six connected builds that turned my home network into a small, monitored enterpr
 
 ## More labs
 
-- [Help desk labs](https://github.com/TannerHollaway/HelpDeskLabs): ticket scenarios worked in ServiceDesk Simulator
-- [Azure honeynet](https://github.com/TannerHollaway/AzureSentinel), [NIST 800-53 hardening](https://github.com/TannerHollaway/Becoming-NIST-80053-compliant), and [incident response](https://github.com/TannerHollaway/Incident-Response): a deliberately exposed Azure environment, investigated in Sentinel, then hardened
-- [Active Directory lab](https://github.com/TannerHollaway/ActiveDirectoryLab): an earlier AD build on Windows Server 2019
+- [Azure honeynet](https://github.com/TannerHollaway/AzureSentinel) and [NIST 800-53 hardening](https://github.com/TannerHollaway/Becoming-NIST-80053-compliant): a deliberately exposed Azure environment, investigated in Sentinel, then hardened
